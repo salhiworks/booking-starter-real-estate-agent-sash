@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {"name": "hands", "master": "hands", "ratio": "2:3", "width": 1100, "widths": [420, 700, 1100], "quality": 52},
+    {"name": "kitchen", "master": "kitchen", "ratio": "3:2", "width": 1600, "widths": [600, 1000, 1600], "quality": 52},
+    {"name": "oak", "master": "oak", "ratio": "2:3", "width": 1000, "widths": [380, 640, 1000], "quality": 46},
+    {"name": "stair", "master": "stair", "ratio": "2:3", "width": 1000, "widths": [380, 640, 1000], "quality": 50},
+    {"name": "key", "master": "key", "ratio": "4:5", "width": 1000, "widths": [380, 640, 1000], "quality": 50},
+    {"name": "porch", "master": "porch", "ratio": "4:5", "width": 1300, "widths": [700, 1300], "quality": 50},
+    {"name": "walk-step", "master": "walk-step", "ratio": "1:1", "width": 1600, "widths": [600, 1000, 1600], "quality": 48},
+    {"name": "walk-hall", "master": "walk-hall", "ratio": "1:1", "width": 1600, "widths": [600, 1000, 1600], "quality": 50},
+    {"name": "walk-front", "master": "walk-front", "ratio": "1:1", "width": 1600, "widths": [600, 1000, 1600], "quality": 50},
+    {"name": "walk-kitchen", "master": "walk-kitchen", "ratio": "1:1", "width": 1600, "widths": [600, 1000, 1600], "quality": 50},
+    {"name": "walk-bedroom", "master": "walk-bedroom", "ratio": "1:1", "width": 1600, "widths": [600, 1000, 1600], "quality": 50},
+    {"name": "walk-garden", "master": "walk-garden", "ratio": "1:1", "width": 1600, "widths": [600, 1000, 1600], "quality": 46},
+    {"name": "desk", "master": "desk", "ratio": "16:9", "width": 2400, "widths": [800, 1400, 2400], "quality": 50},
+    {"name": "marsh", "master": "marsh", "ratio": "13:5", "width": 2600, "widths": [900, 1600, 2600], "position": "south", "quality": 54}
+  ]
+}
